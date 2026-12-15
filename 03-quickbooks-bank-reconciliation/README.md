@@ -50,7 +50,7 @@ Add genuine screenshots from your own QuickBooks Online practice session:
 `04-reconciliation-summary.png` – completed reconciliation summary.
 Before uploading screenshots publicly, hide account numbers, customer details, email addresses, and other private information.
 Files
-`Project_Summary.pdf` – concise project summary.
+`Project\_Summary.pdf` – concise project summary.
 `README.md` – this project description.
 `screenshots/` – folder for genuine QuickBooks Online evidence.
 Add your final corrected practice workbook here once it is ready to share.
